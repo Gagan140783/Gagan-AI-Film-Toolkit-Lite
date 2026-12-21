@@ -1,0 +1,4 @@
+*.json
+*.srt
+.env*
+__pycache__/
